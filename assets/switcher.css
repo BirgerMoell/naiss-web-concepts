@@ -1,0 +1,106 @@
+/* Shared Presentation Switcher Ribbon across all NAISS Concept Pages */
+.concept-ribbon {
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  background: rgba(10, 15, 28, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 13px;
+  color: #cbd5e1;
+  line-height: 1;
+}
+
+.concept-ribbon__inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: nowrap;
+}
+
+.concept-ribbon__brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #f8fafc;
+  text-decoration: none;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.concept-ribbon__badge {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 3px 7px;
+  border-radius: 999px;
+  background: rgba(212, 160, 23, 0.18);
+  color: #facc15;
+  border: 1px solid rgba(250, 204, 21, 0.3);
+}
+
+.concept-ribbon__links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 4px 0;
+  min-width: 0;
+}
+.concept-ribbon__links::-webkit-scrollbar { display: none; }
+
+.concept-ribbon__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: #94a3b8;
+  text-decoration: none;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+.concept-ribbon__link:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+.concept-ribbon__link.is-active {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.concept-ribbon__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.concept-ribbon__dot--hub { background: #94a3b8; }
+.concept-ribbon__dot--national { background: #e5b82e; }
+.concept-ribbon__dot--compute { background: #00d4ff; }
+.concept-ribbon__dot--researcher { background: #e06d3b; }
+
+@media (max-width: 768px) {
+  .concept-ribbon__inner {
+    padding: 6px 14px;
+    gap: 8px;
+  }
+  .concept-ribbon__brand span:not(.concept-ribbon__badge) {
+    display: none;
+  }
+}

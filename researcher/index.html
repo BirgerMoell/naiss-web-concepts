@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NAISS Researcher Hub — From Scientific Question to Discovery</title>
+  <meta name="description" content="Concept 03 (Researcher Journey): Human-centric guide to NAISS compute, sensitive data, SUPR grants, training workshops, and scientific impact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/switcher.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Proposal Switcher -->
+  <nav class="concept-ribbon" aria-label="Concept switcher">
+    <div class="concept-ribbon__inner">
+      <a class="concept-ribbon__brand" href="../index.html">
+        <span class="concept-ribbon__badge">Proposals</span>
+        <span>NAISS Web Redesign</span>
+      </a>
+      <div class="concept-ribbon__links">
+        <a class="concept-ribbon__link" href="../index.html">
+          <span class="concept-ribbon__dot concept-ribbon__dot--hub"></span>Overview
+        </a>
+        <a class="concept-ribbon__link" href="../national/index.html">
+          <span class="concept-ribbon__dot concept-ribbon__dot--national"></span>01 · National Role
+        </a>
+        <a class="concept-ribbon__link" href="../compute/index.html">
+          <span class="concept-ribbon__dot concept-ribbon__dot--compute"></span>02 · Compute &amp; AI Training
+        </a>
+        <a class="concept-ribbon__link is-active" href="index.html">
+          <span class="concept-ribbon__dot concept-ribbon__dot--researcher"></span>03 · Researcher Journey
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top">
+        <div class="brand__dot" aria-hidden="true">N</div>
+        <div class="brand__text">
+          <strong>NAISS</strong>
+          <span>Researcher Enablement Hub</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#finder">Resource Finder</a>
+        <a href="#what-we-do">What We Do</a>
+        <a href="#grants">How Grants Work</a>
+        <a href="#domains">Science Impact</a>
+        <a href="#training">Training</a>
+      </nav>
+      <a class="btn btn--teal" href="https://supr.naiss.se" target="_blank" rel="noopener">Start in SUPR &nearr;</a>
+    </div>
+  </header>
+
+  <!-- Hero + Interactive Resource Finder -->
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-pill">Free for Researchers at Swedish Universities &amp; Institutes</div>
+          <h1>Bring Your Research Question. We’ll Power the Science.</h1>
+          <p>
+            Whether you are analyzing sensitive clinical genomes, training a Nordic language model, or running your first simulation as a PhD student—NAISS provides free national supercomputing, secure storage, and real human experts to help you succeed.
+          </p>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a class="btn btn--terra" href="#finder">Find Your Resource &rarr;</a>
+            <a class="btn btn--soft" href="#grants">How to Get a Grant</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="../assets/images/hero-researcher.jpg" alt="Warm Scandinavian editorial illustration of protein folding, ocean currents, battery crystal lattice, and neural networks" />
+        </div>
+      </div>
+
+      <!-- Interactive Goal-Based Resource & Grant Finder -->
+      <div class="wizard-box" id="finder">
+        <div class="wizard-head">
+          <h2>What would you like to accomplish?</h2>
+          <span>Select your goal for an instant NAISS system &amp; grant recommendation</span>
+        </div>
+
+        <div class="goal-buttons" role="tablist" aria-label="Research goals">
+          <button class="goal-btn is-active" data-goal="ai" role="tab">
+            <strong>Train AI / ML Models</strong>
+            <span>Deep learning, LLMs, vision &amp; scientific AI</span>
+          </button>
+          <button class="goal-btn" data-goal="sens" role="tab">
+            <strong>Sensitive Clinical Data</strong>
+            <span>Genomics, patient registries &amp; GDPR</span>
+          </button>
+          <button class="goal-btn" data-goal="sim" role="tab">
+            <strong>Run Large Simulations</strong>
+            <span>Physics, climate, chemistry &amp; engineering</span>
+          </button>
+          <button class="goal-btn" data-goal="data" role="tab">
+            <strong>Store &amp; Share Data</strong>
+            <span>Active storage, archival &amp; cloud portals</span>
+          </button>
+        </div>
+
+        <div class="wizard-result" id="wizard-result" aria-live="polite">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What We Do for Researchers -->
+  <section class="section" id="what-we-do">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">What We Do for Users</div>
+        <h2>More Than Supercomputers—A National Support Partner</h2>
+        <p>Every Swedish academic researcher has access to the same world-class compute, storage, and human expertise—regardless of university size.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="pillar-card">
+          <div class="pillar-icon">01</div>
+          <h3>Free National Compute</h3>
+          <p>Access Sweden’s top CPU &amp; GPU systems—including Arrhenius, Dardel, Berzelius, Alvis, and LUMI—at zero cost to your research grant.</p>
+        </article>
+        <article class="pillar-card">
+          <div class="pillar-icon">02</div>
+          <h3>Dedicated Experts</h3>
+          <p>Work directly with NAISS Application Experts and local campus support desks to optimize code, install software, and scale faster.</p>
+        </article>
+        <article class="pillar-card">
+          <div class="pillar-icon">03</div>
+          <h3>Hands-On Training</h3>
+          <p>Join free national workshops—from beginner Linux &amp; Slurm courses to advanced GPU programming and sensitive data handling.</p>
+        </article>
+        <article class="pillar-card">
+          <div class="pillar-icon">04</div>
+          <h3>Safe Sensitive Data</h3>
+          <p>Analyze personal, clinical, and genomic datasets safely inside Bianca (NAISS-SENS), engineered for full GDPR compliance.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plain-English Grant Roadmap & FAQ -->
+  <section class="section section--sand" id="grants">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Grants Made Simple</div>
+        <h2>From Idea to Active Compute in Four Clear Steps</h2>
+        <p>All NAISS allocations—compute, storage, cloud, and sensitive data—are managed in one place: the <strong>SUPR</strong> portal.</p>
+      </div>
+
+      <div class="roadmap-grid">
+        <article class="road-step">
+          <span class="road-step__badge">Step 1 · 2 mins</span>
+          <h3>Log in with SWAMID</h3>
+          <p>Visit <strong>supr.naiss.se</strong> and sign in with your Swedish university account. No separate registration required.</p>
+        </article>
+        <article class="road-step">
+          <span class="road-step__badge">Step 2 · Pick Tier</span>
+          <h3>Choose Your Round</h3>
+          <p>Start with a rolling <strong>Small</strong> or <strong>Medium</strong> grant any day of the year, or apply to biannual <strong>Large</strong> NAC calls.</p>
+        </article>
+        <article class="road-step">
+          <span class="road-step__badge">Step 3 · Review</span>
+          <h3>Fast Evaluation</h3>
+          <p>Small grants are typically approved within days. Large grants undergo fair peer review by the National Allocation Committee.</p>
+        </article>
+        <article class="road-step">
+          <span class="road-step__badge">Step 4 · Collaborate</span>
+          <h3>Invite Your Team</h3>
+          <p>PIs add PhD students, postdocs, and collaborators in SUPR, request system logins, and start computing immediately.</p>
+        </article>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Can a PhD student or postdoc use NAISS resources?</summary>
+          <p>Yes! A Principal Investigator (PI, typically a researcher with a PhD at a Swedish university) applies for the project grant in SUPR and can then add PhD students, master’s students, and collaborators as project members.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I request compute and storage in the same application?</summary>
+          <p>Yes. NAISS supports unified project applications in SUPR so you can request compute hours, active project storage, cloud, and sensitive data capacity together.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What if I am completely new to supercomputers?</summary>
+          <p>Start with a rolling NAISS Small allocation and join our free “Intro to HPC &amp; Slurm” workshop. Our frontline helpdesk and local university branches are ready to guide you step by step.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What do I need before applying for Bianca (Sensitive Data)?</summary>
+          <p>You will need an approved ethical review decision (Etikprövningsmyndigheten) where applicable, and your university’s data processing agreement. UPPMAX &amp; NAISS-SENS staff help verify setup before data transfer.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Science Enabled by NAISS -->
+  <section class="section" id="domains">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Scientific Impact Across Disciplines</div>
+        <h2>Research Made Possible by NAISS</h2>
+        <p>Explore how Swedish research groups across life sciences, climate, materials, and AI use national supercomputing every day.</p>
+      </div>
+
+      <div class="domain-tabs" role="tablist" aria-label="Research domains">
+        <button class="domain-tab is-active" data-domain="life">Life Science &amp; Precision Medicine</button>
+        <button class="domain-tab" data-domain="climate">Climate &amp; Baltic Sea</button>
+        <button class="domain-tab" data-domain="materials">Green Energy &amp; Materials</button>
+        <button class="domain-tab" data-domain="ai">Nordic AI &amp; Humanities</button>
+      </div>
+
+      <div class="domain-panel" id="domain-panel" aria-live="polite">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Upcoming Training & Workshops -->
+  <section class="section section--sand" id="training">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">NAISS Training &amp; Learning</div>
+        <h2>Upcoming Free Workshops &amp; Courses</h2>
+        <p>Open to all researchers and students affiliated with Swedish academia. Recorded sessions and self-study guides are available year-round.</p>
+      </div>
+
+      <div class="courses-grid">
+        <article class="course-card">
+          <div class="course-date">Online · Beginner Friendly</div>
+          <h3>Introduction to NAISS &amp; Slurm</h3>
+          <p>Learn how to connect via SSH, load software modules, submit batch jobs, and manage project storage efficiently.</p>
+          <div class="course-meta">2 Half-Days · Free Registration</div>
+        </article>
+        <article class="course-card">
+          <div class="course-date">Uppsala &amp; Online · Life Science</div>
+          <h3>Working Safely with Sensitive Data on Bianca</h3>
+          <p>Hands-on guide to NAISS-SENS security workflows, two-factor authentication, Wharf data transfers, and bioinformatics pipelines.</p>
+          <div class="course-meta">1 Day · UPPMAX &amp; NAISS-SENS</div>
+        </article>
+        <article class="course-card">
+          <div class="course-date">Online · AI &amp; GPUs</div>
+          <h3>Scaling PyTorch Across Multiple GPUs</h3>
+          <p>Practical techniques for mixed precision, Apptainer containers, and multi-node distributed training on Alvis, Berzelius &amp; Arrhenius.</p>
+          <div class="course-meta">2 Days · Application Experts</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#ffffff; font-family:'Outfit',sans-serif; font-size:1.1rem;">NAISS</strong>
+        <span style="margin-left:10px; font-size:0.88rem;">Concept 03: Researcher Journey &amp; Enablement Proposal</span>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Redesign Hub</a>
+        <a href="../national/index.html">01 · National Role</a>
+        <a href="../compute/index.html">02 · Compute &amp; AI</a>
+        <a href="https://supr.naiss.se" target="_blank" rel="noopener">SUPR Portal &nearr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const goals = {
+      ai: {
+        title: 'Recommended Path: National GPU Clusters & AI Factory',
+        desc: 'For deep learning, computer vision, and foundation models, start with a rolling Small or Medium grant on Alvis or Berzelius—or scale up to Arrhenius, LUMI-G, and the Sweden AI Factory.',
+        tags: ['Alvis (Chalmers)', 'Berzelius (NSC)', 'Arrhenius GH200', 'Sweden AI Factory'],
+        grant: 'Start with NAISS Small (rolling) → Medium / Large NAC Call',
+        cta: 'Open SUPR Portal &nearr;'
+      },
+      sens: {
+        title: 'Recommended Path: Bianca (NAISS-SENS Secure Enclave)',
+        desc: 'Handling patient, genomic, or personal registry data? Bianca at UPPMAX provides isolated virtual project clusters, two-factor login, and dedicated GDPR-compliant support.',
+        tags: ['Bianca (UPPMAX)', 'NAISS-SENS Storage', 'GDPR Compliant', 'Bioinformatics Support'],
+        grant: 'Apply for NAISS-SENS Small or Medium Round in SUPR',
+        cta: 'Apply for SENS Grant &nearr;'
+      },
+      sim: {
+        title: 'Recommended Path: High-Performance CPU & GPU Clusters',
+        desc: 'Run tightly coupled physics, chemistry, CFD, or climate simulations on Dardel (KTH), Arrhenius (Linköping), Tetralith, or Sweden’s national share of EuroHPC LUMI.',
+        tags: ['Dardel (PDC/KTH)', 'Arrhenius (NSC)', 'LUMI National Share', 'Application Experts'],
+        grant: 'Benchmark via Small Round → Submit to Spring/Autumn Large Call',
+        cta: 'Start Compute Proposal &nearr;'
+      },
+      data: {
+        title: 'Recommended Path: Swestore, Project Storage & Cloud',
+        desc: 'Keep active datasets close to your compute jobs, archive long-term research outputs in Swestore/dCache, or host collaborative web tools on the Swedish Science Cloud.',
+        tags: ['Active Project Storage', 'Swestore / dCache', 'Swedish Science Cloud', 'Unified SUPR Grant'],
+        grant: 'Bundle storage directly inside your SUPR project application',
+        cta: 'Request Storage in SUPR &nearr;'
+      }
+    };
+
+    const domains = {
+      life: {
+        title: 'Precision Medicine, Genomics & Structural Biology',
+        desc: 'Swedish medical universities and SciLifeLab researchers rely on Bianca (NAISS-SENS) and GPU clusters to decode rare diseases, run AlphaFold-scale protein modeling, and analyze national clinical cohorts safely.',
+        systems: 'Bianca (UPPMAX), Berzelius, Alvis & Swestore',
+        support: 'Dedicated life-science Application Experts & bioinformatics training',
+        impact: 'Faster diagnostics and GDPR-safe clinical breakthroughs nationwide'
+      },
+      climate: {
+        title: 'High-Resolution Climate & Baltic Sea Modeling',
+        desc: 'In partnership with SMHI and Swedish earth-science departments, NAISS powers high-resolution atmospheric, ocean, and Arctic ice simulations that inform Nordic climate policy and resilience.',
+        systems: 'Dardel (KTH), Arrhenius (NSC) & LUMI EuroHPC',
+        support: 'MPI scaling optimization & large-scale NetCDF data workflows',
+        impact: 'Next-generation Nordic weather and climate projections'
+      },
+      materials: {
+        title: 'Next-Generation Batteries, Solar & Fossil-Free Steel',
+        desc: 'Computational physicists and chemists simulate atomic-scale reactions to discover safer solid-state batteries, greener catalysts, and sustainable industrial materials for Sweden’s green transition.',
+        systems: 'Dardel, Tetralith, Arrhenius & LUMI-C/G',
+        support: 'Quantum chemistry & DFT code tuning with Application Experts',
+        impact: 'Accelerating Sweden’s fossil-free energy and industry goals'
+      },
+      ai: {
+        title: 'Sovereign Nordic AI, Language Models & Digital Humanities',
+        desc: 'From open Swedish language models to historical archive analysis and autonomous systems, NAISS and the Sweden AI Factory equip both technical and humanities researchers with responsible AI compute.',
+        systems: 'Sweden AI Factory, Berzelius, Alvis & LUMI-G',
+        support: 'Distributed training bootcamps & Open OnDemand Jupyter notebooks',
+        impact: 'Open, trustworthy Nordic AI grounded in academic transparency'
+      }
+    };
+
+    function renderGoal(key) {
+      const g = goals[key];
+      document.getElementById('wizard-result').innerHTML = `
+        <div>
+          <h3>${g.title}</h3>
+          <p>${g.desc}</p>
+          <div class="wizard-tags">${g.tags.map(t => `<span class="wizard-tag">${t}</span>`).join('')}</div>
+        </div>
+        <div class="wizard-cta-box">
+          <small>Suggested Grant Route</small>
+          <strong>${g.grant}</strong>
+          <a class="btn btn--teal" style="width:100%" href="https://supr.naiss.se" target="_blank" rel="noopener">${g.cta}</a>
+        </div>
+      `;
+    }
+
+    function renderDomain(key) {
+      const d = domains[key];
+      document.getElementById('domain-panel').innerHTML = `
+        <div>
+          <h3>${d.title}</h3>
+          <p>${d.desc}</p>
+          <a class="btn btn--soft" href="#finder">Match Your Project to These Systems &uarr;</a>
+        </div>
+        <div class="domain-fact-box">
+          <div><strong>Primary NAISS Systems</strong>${d.systems}</div>
+          <div><strong>Expert Enablement</strong>${d.support}</div>
+          <div><strong>National Impact</strong>${d.impact}</div>
+        </div>
+      `;
+    }
+
+    document.querySelectorAll('.goal-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.goal-btn').forEach(b => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        renderGoal(btn.dataset.goal);
+      });
+    });
+
+    document.querySelectorAll('.domain-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.domain-tab').forEach(t => t.classList.remove('is-active'));
+        tab.classList.add('is-active');
+        renderDomain(tab.dataset.domain);
+      });
+    });
+
+    renderGoal('ai');
+    renderDomain('life');
+  </script>
+</body>
+</html>

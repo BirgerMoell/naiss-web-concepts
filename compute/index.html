@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NAISS Compute &amp; AI — Exascale Supercomputing &amp; Large-Scale Training</title>
+  <meta name="description" content="Concept 02 (Compute & Large Training): Technical portal for GPU fabrics, multi-node AI training, HPC simulation clusters, and SUPR compute grants." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/switcher.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Proposal Switcher -->
+  <nav class="concept-ribbon" aria-label="Concept switcher">
+    <div class="concept-ribbon__inner">
+      <a class="concept-ribbon__brand" href="../index.html">
+        <span class="concept-ribbon__badge">Proposals</span>
+        <span>NAISS Web Redesign</span>
+      </a>
+      <div class="concept-ribbon__links">
+        <a class="concept-ribbon__link" href="../index.html">
+          <span class="concept-ribbon__dot concept-ribbon__dot--hub"></span>Overview
+        </a>
+        <a class="concept-ribbon__link" href="../national/index.html">
+          <span class="concept-ribbon__dot concept-ribbon__dot--national"></span>01 · National Role
+        </a>
+        <a class="concept-ribbon__link is-active" href="index.html">
+          <span class="concept-ribbon__dot concept-ribbon__dot--compute"></span>02 · Compute &amp; AI Training
+        </a>
+        <a class="concept-ribbon__link" href="../researcher/index.html">
+          <span class="concept-ribbon__dot concept-ribbon__dot--researcher"></span>03 · Researcher Journey
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top">
+        <div class="brand__logo" aria-hidden="true">N</div>
+        <div class="brand__text">
+          <strong>NAISS</strong>
+          <span>COMPUTE · AI · EUROHPC</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#fabrics">Systems &amp; GPUs</a>
+        <a href="#playbook">Scaling Playbook</a>
+        <a href="#allocations">Compute Grants</a>
+        <a href="#engineering">Expert Support</a>
+      </nav>
+      <a class="btn btn--cyan" href="https://supr.naiss.se" target="_blank" rel="noopener">Launch SUPR &nearr;</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero__content">
+        <div class="status-pill">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          NATIONAL FABRICS ONLINE · ARRHENIUS · SWEDEN AI FACTORY · LUMI-G
+        </div>
+        <h1>Engineered for <span>Foundation-Scale AI</span> &amp; Extreme HPC</h1>
+        <p>
+          Train multi-billion parameter models and run tightly coupled simulations on Sweden’s liquid-cooled GPU and CPU supercomputers—featuring NVIDIA Blackwell &amp; Grace Hopper, AMD MI250X, high-bandwidth fabrics, and free peer-reviewed compute grants.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--cyan" href="#fabrics">Inspect Hardware Matrix &rarr;</a>
+          <a class="btn btn--ghost" href="#playbook">View Slurm &amp; FSDP Playbook</a>
+        </div>
+
+        <div class="telemetry-bar">
+          <div class="telemetry-item">
+            <small>Accelerators</small>
+            <strong>GB200 · GH200 · MI250X</strong>
+          </div>
+          <div class="telemetry-item">
+            <small>Interconnect</small>
+            <strong>Slingshot / InfiniBand</strong>
+          </div>
+          <div class="telemetry-item">
+            <small>AI Factory</small>
+            <strong>NAISS × RISE</strong>
+          </div>
+          <div class="telemetry-item">
+            <small>Academic Cost</small>
+            <strong>0 SEK (SUPR)</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filterable Hardware & Cluster Matrix -->
+  <section class="section" id="fabrics">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__text">
+          <div class="eyebrow">// 01 · NATIONAL COMPUTE FABRICS</div>
+          <h2>Hardware &amp; Accelerator Matrix</h2>
+          <p>Match your workload—from distributed LLM pretraining to MPI molecular dynamics or GDPR-isolated clinical ML—to the optimal NAISS cluster.</p>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter clusters by workload">
+          <button class="filter-btn is-active" data-filter="all">All Systems</button>
+          <button class="filter-btn" data-filter="ai">Large AI / LLMs</button>
+          <button class="filter-btn" data-filter="hpc">HPC Simulation</button>
+          <button class="filter-btn" data-filter="sens">Sensitive Data</button>
+        </div>
+      </div>
+
+      <div class="cluster-grid" id="cluster-grid">
+        <article class="cluster-card" data-tags="ai hpc">
+          <div class="cluster-card__top">
+            <span class="cluster-badge cluster-badge--ai">EuroHPC · Flagship</span>
+            <span class="cluster-host">NSC · Linköping</span>
+          </div>
+          <h3>Arrhenius</h3>
+          <p>Sweden’s first EuroHPC JU supercomputer, unifying high-density AMD Turin CPU nodes with a massive NVIDIA Grace Hopper GPU partition.</p>
+          <div class="spec-list">
+            <div class="spec-row"><span>Accelerators</span><span>NVIDIA GH200 Superchips</span></div>
+            <div class="spec-row"><span>CPU Partition</span><span>AMD EPYC Turin</span></div>
+            <div class="spec-row"><span>Best For</span><span>Hybrid AI + Scientific HPC</span></div>
+          </div>
+        </article>
+
+        <article class="cluster-card" data-tags="ai">
+          <div class="cluster-card__top">
+            <span class="cluster-badge cluster-badge--ai">AI Factory · Blackwell</span>
+            <span class="cluster-host">NAISS + RISE</span>
+          </div>
+          <h3>Sweden AI Factory</h3>
+          <p>AI-optimized BullSequana supercomputer built for foundation model training, sovereign Nordic AI, startups, SMEs, and academic labs.</p>
+          <div class="spec-list">
+            <div class="spec-row"><span>Accelerators</span><span>NVIDIA Blackwell GB200</span></div>
+            <div class="spec-row"><span>Architecture</span><span>BullSequana · Liquid-Cooled</span></div>
+            <div class="spec-row"><span>Best For</span><span>Foundation LLMs &amp; Industrial AI</span></div>
+          </div>
+        </article>
+
+        <article class="cluster-card" data-tags="ai">
+          <div class="cluster-card__top">
+            <span class="cluster-badge cluster-badge--ai">AI / ML Flagship</span>
+            <span class="cluster-host">NSC · Linköping</span>
+          </div>
+          <h3>Berzelius</h3>
+          <p>Dedicated deep-learning supercomputer funded by the Knut and Alice Wallenberg Foundation for large-scale AI and WASP research.</p>
+          <div class="spec-list">
+            <div class="spec-row"><span>Accelerators</span><span>NVIDIA A100 / H100 GPUs</span></div>
+            <div class="spec-row"><span>Fabric</span><span>NVIDIA Quantum InfiniBand</span></div>
+            <div class="spec-row"><span>Best For</span><span>Multi-Node Deep Learning</span></div>
+          </div>
+        </article>
+
+        <article class="cluster-card" data-tags="ai hpc">
+          <div class="cluster-card__top">
+            <span class="cluster-badge">Pre-Exascale · EuroHPC</span>
+            <span class="cluster-host">Kajaani · Swedish Share</span>
+          </div>
+          <h3>LUMI-G &amp; LUMI-C</h3>
+          <p>One of Europe’s fastest pre-exascale machines. NAISS manages Sweden’s dedicated national share for extreme-scale multi-node runs.</p>
+          <div class="spec-list">
+            <div class="spec-row"><span>Accelerators</span><span>AMD Instinct MI250X</span></div>
+            <div class="spec-row"><span>Interconnect</span><span>HPE Slingshot-11 (200 Gbps)</span></div>
+            <div class="spec-row"><span>Best For</span><span>Extreme-Scale Training &amp; Climate</span></div>
+          </div>
+        </article>
+
+        <article class="cluster-card" data-tags="hpc">
+          <div class="cluster-card__top">
+            <span class="cluster-badge">General HPC · Cray EX</span>
+            <span class="cluster-host">PDC · KTH Stockholm</span>
+          </div>
+          <h3>Dardel</h3>
+          <p>High-throughput HPE Cray EX supercomputer built for tightly coupled MPI codes, fluid dynamics, quantum chemistry, and materials science.</p>
+          <div class="spec-list">
+            <div class="spec-row"><span>Architecture</span><span>HPE Cray EX (CPU + GPU)</span></div>
+            <div class="spec-row"><span>Storage</span><span>High-IOPS Lustre + Swestore</span></div>
+            <div class="spec-row"><span>Best For</span><span>MPI Simulations &amp; Biophysics</span></div>
+          </div>
+        </article>
+
+        <article class="cluster-card" data-tags="ai sens">
+          <div class="cluster-card__top">
+            <span class="cluster-badge cluster-badge--sens">AI + Sensitive Data</span>
+            <span class="cluster-host">C3SE &amp; UPPMAX</span>
+          </div>
+          <h3>Alvis &amp; Bianca (SENS)</h3>
+          <p>Alvis delivers interactive ML/AI workflows at Chalmers; Bianca provides an isolated, GDPR-compliant enclave for sensitive clinical &amp; genomic data.</p>
+          <div class="spec-list">
+            <div class="spec-row"><span>Alvis</span><span>Dedicated AI GPUs + OnDemand</span></div>
+            <div class="spec-row"><span>Bianca</span><span>Isolated NAISS-SENS VMs</span></div>
+            <div class="spec-row"><span>Best For</span><span>Applied ML &amp; Precision Medicine</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Large-Scale Training & HPC Playbook -->
+  <section class="section section--alt" id="playbook">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__text">
+          <div class="eyebrow">// 02 · FROM SUPR TO SBATCH</div>
+          <h2>Large-Scale Training &amp; Execution Playbook</h2>
+          <p>Reference templates for scaling multi-node PyTorch training, MPI physics codes, and high-throughput dataset staging on NAISS clusters.</p>
+        </div>
+      </div>
+
+      <div class="playbook-shell">
+        <div class="playbook-tabs">
+          <div class="playbook-tab-group" role="tablist">
+            <button class="code-tab is-active" data-code="fsdp">01 · PyTorch FSDP Multi-Node</button>
+            <button class="code-tab" data-code="mpi">02 · HPE Cray MPI Simulation</button>
+            <button class="code-tab" data-code="io">03 · Dataset Staging &amp; Containers</button>
+          </div>
+          <button class="copy-btn" id="copy-code">Copy Snippet</button>
+        </div>
+        <div class="playbook-body">
+          <pre class="playbook-code"><code id="code-display"></code></pre>
+          <div class="playbook-notes" id="code-notes"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compute Grants & Scaling Pipeline -->
+  <section class="section" id="allocations">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__text">
+          <div class="eyebrow">// 03 · RESOURCE GRANTS VIA SUPR</div>
+          <h2>Scaling Your Compute Allocation</h2>
+          <p>Start with a rolling Small grant to benchmark scaling efficiency, then step up to Medium, NAISS Large, or Sweden AI Factory capacity.</p>
+        </div>
+        <a class="btn btn--cyan" href="https://supr.naiss.se" target="_blank" rel="noopener">Apply in SUPR &nearr;</a>
+      </div>
+
+      <div class="pipeline-grid">
+        <article class="pipeline-card">
+          <div class="pipeline-card__tier">Stage 01 · Benchmark</div>
+          <h3>Small Round</h3>
+          <p>Ideal for porting models, verifying multi-node GPU scaling, and preparing strong benchmark data for a Large call.</p>
+          <div class="pipeline-card__meta">Rolling · Approved in days</div>
+        </article>
+        <article class="pipeline-card">
+          <div class="pipeline-card__tier">Stage 02 · Production</div>
+          <h3>Medium Round</h3>
+          <p>Sustained GPU/CPU hours plus active project storage for active research teams running continuous training or simulations.</p>
+          <div class="pipeline-card__meta">Continuous · Monthly evaluation</div>
+        </article>
+        <article class="pipeline-card">
+          <div class="pipeline-card__tier">Stage 03 · Flagship</div>
+          <h3>NAISS Large / LUMI</h3>
+          <p>Major compute grants on Arrhenius, Berzelius, Dardel, Alvis, and LUMI awarded by the National Allocation Committee (NAC).</p>
+          <div class="pipeline-card__meta">Biannual · Spring &amp; Autumn calls</div>
+        </article>
+        <article class="pipeline-card">
+          <div class="pipeline-card__tier">Stage 04 · Sovereign AI</div>
+          <h3>Sweden AI Factory</h3>
+          <p>Fast-track AI compute, sensitive-data security, and MLOps guidance for academic labs, startups, SMEs, and the public sector.</p>
+          <div class="pipeline-card__meta">NAISS × RISE · EuroHPC AI Factory</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Performance Engineering & User Support -->
+  <section class="section section--alt" id="engineering">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__text">
+          <div class="eyebrow">// 04 · PERFORMANCE ENGINEERING &amp; TRAINING</div>
+          <h2>Maximize Every GPU Hour</h2>
+          <p>NAISS Application Experts and technical trainers help your team eliminate bottlenecks, optimize communication, and scale cleanly.</p>
+        </div>
+      </div>
+
+      <div class="support-grid">
+        <article class="support-card">
+          <h3>Application Experts (AEs)</h3>
+          <p>Direct collaboration with HPC &amp; AI specialists for NCCL/RCCL tuning, mixed-precision profiling, CUDA/HIP porting, and memory optimization across multi-node runs.</p>
+        </article>
+        <article class="support-card">
+          <h3>GPU &amp; Distributed AI Bootcamps</h3>
+          <p>Hands-on NAISS workshops covering PyTorch FSDP, DeepSpeed, Apptainer containers, Slurm arrays, and profiling tools (Nsight / Omniperf)—free for Swedish researchers.</p>
+        </article>
+        <article class="support-card">
+          <h3>Unified Technical Docs &amp; Helpdesk</h3>
+          <p>System-specific module guides, benchmark scripts, live queue/status updates, and fast engineer-to-engineer support tickets routed straight to center specialists.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div><strong>NAISS</strong> · Concept 02: Compute &amp; Large-Scale AI Training Proposal</div>
+      <div class="footer-links">
+        <a href="../index.html">Redesign Hub</a>
+        <a href="../national/index.html">01 · National Role</a>
+        <a href="../researcher/index.html">03 · Researcher Journey</a>
+        <a href="https://supr.naiss.se" target="_blank" rel="noopener">SUPR Portal &nearr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Cluster Filter
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('.cluster-card').forEach(card => {
+          const tags = card.dataset.tags.split(' ');
+          card.style.display = (filter === 'all' || tags.includes(filter)) ? 'flex' : 'none';
+        });
+      });
+    });
+
+    // Playbook Code Switcher
+    const snippets = {
+      fsdp: {
+        code: `#!/bin/bash
+#SBATCH -A naiss2026-large-ai
+#SBATCH --nodes=8
+#SBATCH --gpus-per-node=4
+#SBATCH --ntasks-per-node=1
+#SBATCH --time=24:00:00
+#SBATCH --job-name=nordic-llm-70b
+
+module load buildenv-gcccuda/12.4
+export NCCL_IB_HCA=mlx5
+export MASTER_ADDR=$(scontrol show hostnames "$SLURM_JOB_NODELIST" | head -n 1)
+
+srun apptainer exec --nv containers/pytorch-2.6.sif \\
+  torchrun --nnodes=8 --nproc_per_node=4 \\
+  --rdzv_backend=c10d --rdzv_endpoint=$MASTER_ADDR:29500 \\
+  train_fsdp.py --bf16 --activation-checkpointing`,
+        title: 'Multi-Node Distributed Training (PyTorch FSDP)',
+        desc: 'Scale foundation models seamlessly across Arrhenius GH200, Sweden AI Factory GB200, Berzelius, or LUMI-G with containerized PyTorch and high-speed RDMA.',
+        bullets: [
+          'Use Apptainer (.sif) containers for reproducible CUDA/ROCm stacks',
+          'Enable BF16 + gradient checkpointing to maximize throughput per node',
+          'Request a Small grant first to attach scaling plots to your Large NAC call'
+        ]
+      },
+      mpi: {
+        code: `#!/bin/bash
+#SBATCH -A naiss2026-5-142
+#SBATCH -p main
+#SBATCH --nodes=32
+#SBATCH --ntasks-per-node=128
+#SBATCH --time=12:00:00
+#SBATCH --job-name=baltic-ocean-sim
+
+module load PDC/24.11
+module load openmpi/5.0
+
+# Launch 4,096 MPI ranks over HPE Slingshot interconnect
+srun --cpu-bind=cores ./bin/ocean_solver \\
+  --grid=highres_baltic.nc \\
+  --checkpoint-dir=/cfs/klemming/projects/supr/baltic/`,
+        title: 'Tightly Coupled MPI Simulation (Dardel / Arrhenius)',
+        desc: 'Leverage low-latency HPE Slingshot and InfiniBand interconnects for fluid dynamics, climate modeling, quantum chemistry, and materials discovery.',
+        bullets: [
+          'Bind MPI ranks cleanly to physical cores with --cpu-bind=cores',
+          'Write periodic checkpoints to fast parallel Lustre project storage',
+          'Consult NAISS Application Experts for profiling & vectorization'
+        ]
+      },
+      io: {
+        code: `# 1. Pack millions of small training files into a single SquashFS archive
+mksquashfs ./imagenet_raw /proj/naiss2026-ai/datasets/imagenet.sqsh -comp lz4
+
+# 2. Mount directly inside Apptainer with zero metadata pressure on Lustre
+apptainer exec --nv \\
+  --overlay /proj/naiss2026-ai/datasets/imagenet.sqsh:ro \\
+  containers/pytorch-2.6.sif python train.py --data /data
+
+# 3. Archive finalized datasets to Swestore / dCache for long-term retention
+rclone copy /proj/naiss2026-ai/checkpoints swestore:project-archive/`,
+        title: 'High-Throughput I/O & Dataset Staging',
+        desc: 'Avoid parallel filesystem metadata bottlenecks during multi-node training by packaging datasets and using node-local NVMe scratch.',
+        bullets: [
+          'Use SquashFS or WebDataset shards instead of millions of tiny files',
+          'Bundle active storage & Swestore archival requests in your SUPR grant',
+          'Keep sensitive personal data strictly inside Bianca (NAISS-SENS)'
+        ]
+      }
+    };
+
+    let currentCode = 'fsdp';
+    function renderCode(key) {
+      currentCode = key;
+      const s = snippets[key];
+      document.getElementById('code-display').textContent = s.code;
+      document.getElementById('code-notes').innerHTML = `
+        <h3>${s.title}</h3>
+        <p>${s.desc}</p>
+        <ul>${s.bullets.map(b => `<li>${b}</li>`).join('')}</ul>
+      `;
+    }
+
+    document.querySelectorAll('.code-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.code-tab').forEach(t => t.classList.remove('is-active'));
+        tab.classList.add('is-active');
+        renderCode(tab.dataset.code);
+      });
+    });
+
+    document.getElementById('copy-code').addEventListener('click', (e) => {
+      navigator.clipboard.writeText(snippets[currentCode].code);
+      e.target.textContent = 'Copied!';
+      setTimeout(() => { e.target.textContent = 'Copy Snippet'; }, 1600);
+    });
+
+    renderCode('fsdp');
+  </script>
+</body>
+</html>
