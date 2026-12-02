@@ -3,21 +3,22 @@
   position: sticky;
   top: 0;
   z-index: 9999;
-  background: rgba(10, 15, 28, 0.94);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(7, 11, 22, 0.92);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   font-size: 13px;
   color: #cbd5e1;
   line-height: 1;
+  box-shadow: 0 1px 16px rgba(0, 0, 0, 0.25);
 }
 
 .concept-ribbon__inner {
   max-width: 1320px;
   margin: 0 auto;
   padding: 0 20px;
-  height: 44px;
+  height: 46px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -28,24 +29,32 @@
 .concept-ribbon__brand {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 9px;
   font-weight: 600;
   color: #f8fafc;
   text-decoration: none;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.015em;
   white-space: nowrap;
+  transition: opacity 0.15s ease;
+}
+
+.concept-ribbon__brand:hover {
+  opacity: 0.9;
 }
 
 .concept-ribbon__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   font-size: 10px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  padding: 3px 7px;
+  letter-spacing: 0.09em;
+  padding: 4px 8px;
   border-radius: 999px;
-  background: rgba(212, 160, 23, 0.18);
-  color: #facc15;
-  border: 1px solid rgba(250, 204, 21, 0.3);
+  background: rgba(250, 204, 21, 0.14);
+  color: #fde047;
+  border: 1px solid rgba(250, 204, 21, 0.28);
 }
 
 .concept-ribbon__links {
@@ -62,25 +71,29 @@
 .concept-ribbon__link {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
   padding: 6px 12px;
-  border-radius: 6px;
+  border-radius: 8px;
   color: #94a3b8;
   text-decoration: none;
   font-weight: 500;
+  font-size: 12.5px;
   white-space: nowrap;
-  transition: background 0.18s ease, color 0.18s ease;
+  border: 1px solid transparent;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
 }
 
 .concept-ribbon__link:hover {
-  background: rgba(255, 255, 255, 0.08);
-  color: #ffffff;
+  background: rgba(255, 255, 255, 0.07);
+  color: #f8fafc;
 }
 
 .concept-ribbon__link.is-active {
-  background: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.14);
   color: #ffffff;
   font-weight: 600;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
 .concept-ribbon__dot {
@@ -88,16 +101,17 @@
   height: 7px;
   border-radius: 50%;
   display: inline-block;
+  flex-shrink: 0;
 }
 
 .concept-ribbon__dot--hub { background: #94a3b8; }
-.concept-ribbon__dot--national { background: #e5b82e; }
-.concept-ribbon__dot--compute { background: #00d4ff; }
-.concept-ribbon__dot--researcher { background: #e06d3b; }
+.concept-ribbon__dot--national { background: #facc15; box-shadow: 0 0 8px rgba(250, 204, 21, 0.55); }
+.concept-ribbon__dot--compute { background: #00d4ff; box-shadow: 0 0 8px rgba(0, 212, 255, 0.6); }
+.concept-ribbon__dot--researcher { background: #f28452; box-shadow: 0 0 8px rgba(242, 132, 82, 0.55); }
 
 @media (max-width: 768px) {
   .concept-ribbon__inner {
-    padding: 6px 14px;
+    padding: 0 14px;
     gap: 8px;
   }
   .concept-ribbon__brand span:not(.concept-ribbon__badge) {

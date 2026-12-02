@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NAISS — Sweden’s National Academic Infrastructure for Supercomputing</title>
   <meta name="description" content="Concept 01 (National Role): Sovereign, fossil-free national supercomputing, AI, and research data infrastructure for Sweden." />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
@@ -40,7 +41,15 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="#top">
-        <div class="brand__mark" aria-hidden="true">N</div>
+        <div class="brand__mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+            <path d="M8 24V8l16 16V8" stroke="#facc15" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="8" cy="8" r="2.4" fill="#38bdf8"/>
+            <circle cx="24" cy="24" r="2.4" fill="#38bdf8"/>
+            <circle cx="24" cy="8" r="2.4" fill="#facc15"/>
+            <circle cx="8" cy="24" r="2.4" fill="#facc15"/>
+          </svg>
+        </div>
         <div class="brand__text">
           <strong>NAISS</strong>
           <span>National Academic Infrastructure for Supercomputing in Sweden</span>
@@ -53,7 +62,10 @@
         <a href="#services">User Support</a>
         <a href="#governance">Consortium</a>
       </nav>
-      <a class="btn btn--primary" href="#grants">Apply for Resources</a>
+      <a class="btn btn--primary" href="#grants">
+        Apply for Resources
+        <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
     </div>
   </header>
 
@@ -61,14 +73,23 @@
   <section class="hero" id="top">
     <div class="container">
       <div class="hero__content">
-        <div class="eyebrow">Funded by the Swedish Research Council · Hosted by Linköping University</div>
+        <div class="eyebrow">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>
+          Funded by the Swedish Research Council · Hosted by Linköping University
+        </div>
         <h1>Sweden’s Sovereign Infrastructure for Scientific Discovery</h1>
         <p>
           NAISS unites twelve Swedish partner universities, SMHI, and European EuroHPC supercomputing into one sustainable, fossil-free national platform—providing free world-class compute, AI, and secure data storage to researchers across Sweden.
         </p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="#grants">Explore Grants &amp; SUPR &rarr;</a>
-          <a class="btn btn--outline" href="#network">View National Systems</a>
+          <a class="btn btn--primary" href="#grants">
+            Explore Grants &amp; SUPR
+            <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a class="btn btn--outline" href="#network">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+            View National Systems
+          </a>
         </div>
       </div>
     </div>
@@ -78,20 +99,40 @@
   <section class="metrics-strip" aria-label="Key national indicators">
     <div class="container metrics-grid">
       <div class="metric-item">
-        <strong>12 + SMHI</strong>
-        <span>Swedish Partner Universities &amp; Institutes</span>
+        <div class="metric-item__icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M6 21V10"/><path d="M10 21V10"/><path d="M14 21V10"/><path d="M18 21V10"/><polygon points="12 2 2 7 22 7 12 2"/></svg>
+        </div>
+        <div>
+          <strong>12 + SMHI</strong>
+          <span>Swedish Partner Universities &amp; Institutes</span>
+        </div>
       </div>
       <div class="metric-item">
-        <strong>100% Fossil-Free</strong>
-        <span>Nordic Hydro &amp; Heat-Recovery Operations</span>
+        <div class="metric-item__icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        </div>
+        <div>
+          <strong>100% Fossil-Free</strong>
+          <span>Nordic Hydro &amp; Heat-Recovery Operations</span>
+        </div>
       </div>
       <div class="metric-item">
-        <strong>EuroHPC JU</strong>
-        <span>Arrhenius, LUMI &amp; Sweden AI Factory</span>
+        <div class="metric-item__icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+        </div>
+        <div>
+          <strong>EuroHPC JU</strong>
+          <span>Arrhenius, LUMI &amp; Sweden AI Factory</span>
+        </div>
       </div>
       <div class="metric-item">
-        <strong>Free of Charge</strong>
-        <span>Peer-Reviewed Academic Resource Grants</span>
+        <div class="metric-item__icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        </div>
+        <div>
+          <strong>Free of Charge</strong>
+          <span>Peer-Reviewed Academic Resource Grants</span>
+        </div>
       </div>
     </div>
   </section>
@@ -108,21 +149,36 @@
       </div>
       <div class="mission-grid">
         <article class="mission-card">
-          <div class="mission-card__num">01</div>
+          <div class="mission-card__top">
+            <div class="mission-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+            </div>
+            <div class="mission-card__num">01</div>
+          </div>
           <h3>National Strategic Coordination</h3>
           <p>
             Funded by Vetenskapsrådet and hosted at Linköping University, NAISS consolidates national HPC, AI, cloud, and storage under a single unified governance framework.
           </p>
         </article>
         <article class="mission-card">
-          <div class="mission-card__num">02</div>
+          <div class="mission-card__top">
+            <div class="mission-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div class="mission-card__num">02</div>
+          </div>
           <h3>European EuroHPC Leadership</h3>
           <p>
             From Sweden’s first EuroHPC supercomputer <strong>Arrhenius</strong> and the <strong>Sweden AI Factory</strong> (with RISE) to Sweden’s share of <strong>LUMI</strong>, NAISS connects Swedish researchers to continental scale.
           </p>
         </article>
         <article class="mission-card">
-          <div class="mission-card__num">03</div>
+          <div class="mission-card__top">
+            <div class="mission-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <div class="mission-card__num">03</div>
+          </div>
           <h3>Sustainable Green Computing</h3>
           <p>
             Powered by Sweden’s fossil-free electricity grid and engineered for district heating recovery, NAISS enables high-impact science with one of the lowest carbon footprints in the world.
@@ -146,28 +202,46 @@
       <div class="network-layout">
         <div class="node-list" role="tablist" aria-label="NAISS hosting centers">
           <button class="node-btn is-active" data-node="nsc" role="tab" aria-selected="true">
-            <strong>Linköping · NSC (Host)</strong>
-            <span>Arrhenius · Berzelius · Tetralith · Sweden AI Factory</span>
+            <span class="node-btn__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div>
+              <strong>Linköping · NSC (Host)</strong>
+              <span>Arrhenius · Berzelius · Tetralith · Sweden AI Factory</span>
+            </div>
           </button>
           <button class="node-btn" data-node="pdc" role="tab" aria-selected="false">
-            <strong>Stockholm · PDC (KTH)</strong>
-            <span>Dardel HPE Cray EX · General-Purpose HPC</span>
+            <span class="node-btn__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg></span>
+            <div>
+              <strong>Stockholm · PDC (KTH)</strong>
+              <span>Dardel HPE Cray EX · General-Purpose HPC</span>
+            </div>
           </button>
           <button class="node-btn" data-node="uppmax" role="tab" aria-selected="false">
-            <strong>Uppsala · UPPMAX</strong>
-            <span>Bianca (NAISS-SENS) · Life Science &amp; Sensitive Data</span>
+            <span class="node-btn__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+            <div>
+              <strong>Uppsala · UPPMAX</strong>
+              <span>Bianca (NAISS-SENS) · Life Science &amp; Sensitive Data</span>
+            </div>
           </button>
           <button class="node-btn" data-node="c3se" role="tab" aria-selected="false">
-            <strong>Gothenburg · C3SE (Chalmers)</strong>
-            <span>Alvis AI/ML Cluster · Vera · Deep Learning</span>
+            <span class="node-btn__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M9 2v2M15 20v2M9 20v2M2 15h2M2 9h2M20 15h2M20 9h2"/></svg></span>
+            <div>
+              <strong>Gothenburg · C3SE (Chalmers)</strong>
+              <span>Alvis AI/ML Cluster · Vera · Deep Learning</span>
+            </div>
           </button>
           <button class="node-btn" data-node="lunarc" role="tab" aria-selected="false">
-            <strong>Lund · LUNARC &amp; Umeå · HPC2N</strong>
-            <span>Cosmos · Kebnekaise · Regional Support &amp; Training</span>
+            <span class="node-btn__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+            <div>
+              <strong>Lund · LUNARC &amp; Umeå · HPC2N</strong>
+              <span>Cosmos · Kebnekaise · Regional Support &amp; Training</span>
+            </div>
           </button>
           <button class="node-btn" data-node="lumi" role="tab" aria-selected="false">
-            <strong>Kajaani, Finland · LUMI (EuroHPC)</strong>
-            <span>Swedish National Share · Pre-Exascale GPU &amp; CPU</span>
+            <span class="node-btn__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+            <div>
+              <strong>Kajaani, Finland · LUMI (EuroHPC)</strong>
+              <span>Swedish National Share · Pre-Exascale GPU &amp; CPU</span>
+            </div>
           </button>
         </div>
 
@@ -190,11 +264,26 @@
       </div>
 
       <div class="tabs" role="tablist" aria-label="Grant allocation tiers">
-        <button class="tab-btn is-active" data-grant="small">Small Rounds</button>
-        <button class="tab-btn" data-grant="medium">Medium Rounds</button>
-        <button class="tab-btn" data-grant="large">Large / NAC Rounds</button>
-        <button class="tab-btn" data-grant="sens">Sensitive Data (SENS)</button>
-        <button class="tab-btn" data-grant="storage">Storage &amp; Cloud</button>
+        <button class="tab-btn is-active" data-grant="small">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          Small Rounds
+        </button>
+        <button class="tab-btn" data-grant="medium">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          Medium Rounds
+        </button>
+        <button class="tab-btn" data-grant="large">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+          Large / NAC Rounds
+        </button>
+        <button class="tab-btn" data-grant="sens">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Sensitive Data (SENS)
+        </button>
+        <button class="tab-btn" data-grant="storage">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+          Storage &amp; Cloud
+        </button>
       </div>
 
       <div class="grant-panel" id="grant-panel" aria-live="polite">
@@ -203,22 +292,34 @@
 
       <div class="steps-row">
         <div class="step-box">
-          <div class="step-box__num">1</div>
+          <div class="step-box__head">
+            <div class="step-box__num">1</div>
+            <svg class="icon step-box__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+          </div>
           <h4>Sign in with SWAMID</h4>
           <p>Log in to the Swedish User and Project Repository (SUPR) using your Swedish university credentials.</p>
         </div>
         <div class="step-box">
-          <div class="step-box__num">2</div>
+          <div class="step-box__head">
+            <div class="step-box__num">2</div>
+            <svg class="icon step-box__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+          </div>
           <h4>Submit Unified Proposal</h4>
           <p>Request compute, storage, cloud, and SENS resources together in a single project application.</p>
         </div>
         <div class="step-box">
-          <div class="step-box__num">3</div>
+          <div class="step-box__head">
+            <div class="step-box__num">3</div>
+            <svg class="icon step-box__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
           <h4>Peer &amp; Technical Review</h4>
           <p>Small/Medium rounds are evaluated continuously; Large rounds are reviewed by the NAC each spring and autumn.</p>
         </div>
         <div class="step-box">
-          <div class="step-box__num">4</div>
+          <div class="step-box__head">
+            <div class="step-box__num">4</div>
+            <svg class="icon step-box__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+          </div>
           <h4>Add Team &amp; Compute</h4>
           <p>Principal Investigators invite PhD students and collaborators, request system accounts, and launch workloads.</p>
         </div>
@@ -239,39 +340,59 @@
 
       <div class="services-grid">
         <article class="service-card">
-          <h3>Distributed Frontline Helpdesk</h3>
+          <div class="service-card__head">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg>
+            </div>
+            <h3>Distributed Frontline Helpdesk</h3>
+          </div>
           <p>Coordinated technical support staffed by specialists across all partner university branches.</p>
           <ul>
-            <li>Unified ticketing routed directly to the right cluster engineers</li>
-            <li>Software installation, module environments &amp; container guidance</li>
-            <li>Local on-campus office hours at partner universities</li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Unified ticketing routed directly to the right cluster engineers</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Software installation, module environments &amp; container guidance</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Local on-campus office hours at partner universities</span></li>
           </ul>
         </article>
         <article class="service-card">
-          <h3>Application Experts (AEs)</h3>
+          <div class="service-card__head">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Application Experts (AEs)</h3>
+          </div>
           <p>Embedded domain and HPC specialists who partner with research groups on complex computational challenges.</p>
           <ul>
-            <li>Code profiling, parallelization, and GPU porting (CUDA / HIP / OpenMP)</li>
-            <li>Scaling large AI/ML training pipelines across multi-node fabrics</li>
-            <li>Domain expertise in life sciences, climate, materials, and physics</li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Code profiling, parallelization, and GPU porting (CUDA / HIP / OpenMP)</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Scaling large AI/ML training pipelines across multi-node fabrics</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Domain expertise in life sciences, climate, materials, and physics</span></li>
           </ul>
         </article>
         <article class="service-card">
-          <h3>National Training Academy</h3>
+          <div class="service-card__head">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <h3>National Training Academy</h3>
+          </div>
           <p>Continuous hands-on courses, workshops, and recorded self-study material free for Swedish academia.</p>
           <ul>
-            <li>Introductory Linux, Slurm &amp; HPC fundamentals for new PhD students</li>
-            <li>Advanced GPU computing, distributed deep learning &amp; profiling</li>
-            <li>Open-access documentation and self-paced tutorials</li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Introductory Linux, Slurm &amp; HPC fundamentals for new PhD students</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Advanced GPU computing, distributed deep learning &amp; profiling</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Open-access documentation and self-paced tutorials</span></li>
           </ul>
         </article>
         <article class="service-card">
-          <h3>Sensitive Data &amp; Storage Stewardship</h3>
+          <div class="service-card__head">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><rect x="9" y="10" width="6" height="5" rx="1"/><path d="M10 10V8a2 2 0 0 1 4 0v2"/></svg>
+            </div>
+            <h3>Sensitive Data &amp; Storage Stewardship</h3>
+          </div>
           <p>Purpose-built national security for clinical, genomic, and registry research under GDPR.</p>
           <ul>
-            <li>Isolated NAISS-SENS environment (Bianca) with strict access controls</li>
-            <li>High-capacity Swestore &amp; dCache active and archival research storage</li>
-            <li>Data management guidance aligned with Swedish funding mandates</li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Isolated NAISS-SENS environment (Bianca) with strict access controls</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>High-capacity Swestore &amp; dCache active and archival research storage</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Data management guidance aligned with Swedish funding mandates</span></li>
           </ul>
         </article>
       </div>
@@ -290,22 +411,22 @@
       </div>
 
       <div class="partners-grid">
-        <div class="partner-pill">Linköping University <span>Host</span></div>
-        <div class="partner-pill">KTH Royal Institute of Technology</div>
-        <div class="partner-pill">Uppsala University</div>
-        <div class="partner-pill">Chalmers University of Technology</div>
-        <div class="partner-pill">Lund University</div>
-        <div class="partner-pill">Umeå University</div>
-        <div class="partner-pill">Karolinska Institutet</div>
-        <div class="partner-pill">Stockholm University</div>
-        <div class="partner-pill">University of Gothenburg</div>
-        <div class="partner-pill">SLU</div>
-        <div class="partner-pill">Luleå University of Technology</div>
-        <div class="partner-pill">Linnaeus University</div>
-        <div class="partner-pill">SMHI <span>Partner</span></div>
-        <div class="partner-pill">RISE <span>AI Factory</span></div>
-        <div class="partner-pill">Vetenskapsrådet <span>Funder</span></div>
-        <div class="partner-pill">EuroHPC JU <span>European</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>Linköping University</span><span class="partner-pill__role">Host</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>KTH Royal Institute of Technology</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>Uppsala University</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>Chalmers University of Technology</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>Lund University</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>Umeå University</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>Karolinska Institutet</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>Stockholm University</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>University of Gothenburg</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>SLU</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>Luleå University of Technology</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>Linnaeus University</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg>SMHI</span><span class="partner-pill__role">Partner</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg>RISE</span><span class="partner-pill__role">AI Factory</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Vetenskapsrådet</span><span class="partner-pill__role">Funder</span></div>
+        <div class="partner-pill"><span class="partner-pill__name"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>EuroHPC JU</span><span class="partner-pill__role">European</span></div>
       </div>
     </div>
   </section>
@@ -316,7 +437,7 @@
       <div class="footer-grid">
         <div>
           <h4>NAISS</h4>
-          <p style="font-size:0.88rem; margin:0; max-width:300px;">
+          <p style="font-size:0.88rem; margin:0; max-width:300px; color:#94a3b8;">
             National Academic Infrastructure for Supercomputing in Sweden. Hosted by Linköping University and funded by the Swedish Research Council (Vetenskapsrådet).
           </p>
         </div>
@@ -355,6 +476,17 @@
   </footer>
 
   <script>
+    const svgIcons = {
+      pin: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>',
+      cpu: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M9 2v2M15 20v2M9 20v2M2 15h2M2 9h2M20 15h2M20 9h2"/></svg>',
+      arrow: '<svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>',
+      ext: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>',
+      user: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>',
+      cal: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>',
+      shield: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>',
+      server: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>'
+    };
+
     const nodes = {
       nsc: {
         tag: 'National Host Center · Linköping University',
@@ -471,13 +603,13 @@
       const n = nodes[key];
       const el = document.getElementById('node-detail');
       el.innerHTML = `
-        <span class="node-detail__tag">${n.tag}</span>
+        <span class="node-detail__tag">${svgIcons.pin}${n.tag}</span>
         <h3>${n.title}</h3>
         <p>${n.desc}</p>
         <div class="node-specs">
-          ${n.specs.map(s => `<div class="node-spec"><small>${s.label}</small><strong>${s.value}</strong></div>`).join('')}
+          ${n.specs.map(s => `<div class="node-spec"><small>${svgIcons.cpu}${s.label}</small><strong>${s.value}</strong></div>`).join('')}
         </div>
-        <a class="btn btn--primary" href="#grants">Apply for Access via SUPR &rarr;</a>
+        <a class="btn btn--primary" href="#grants">Apply for Access via SUPR ${svgIcons.arrow}</a>
       `;
     }
 
@@ -489,13 +621,13 @@
           <div>
             <h3>${g.title}</h3>
             <p>${g.desc}</p>
-            <a class="btn btn--gold" href="https://supr.naiss.se" target="_blank" rel="noopener">Open SUPR Portal &nearr;</a>
+            <a class="btn btn--gold" href="https://supr.naiss.se" target="_blank" rel="noopener">Open SUPR Portal ${svgIcons.ext}</a>
           </div>
           <div class="grant-meta">
-            <div><strong>Eligibility</strong>${g.eligibility}</div>
-            <div><strong>Call Schedule</strong>${g.schedule}</div>
-            <div><strong>Review Process</strong>${g.review}</div>
-            <div><strong>Available Resources</strong>${g.systems}</div>
+            <div class="grant-meta__row"><strong>${svgIcons.user}Eligibility</strong>${g.eligibility}</div>
+            <div class="grant-meta__row"><strong>${svgIcons.cal}Call Schedule</strong>${g.schedule}</div>
+            <div class="grant-meta__row"><strong>${svgIcons.shield}Review Process</strong>${g.review}</div>
+            <div class="grant-meta__row"><strong>${svgIcons.server}Available Resources</strong>${g.systems}</div>
           </div>
         </div>
       `;

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NAISS Compute &amp; AI — Exascale Supercomputing &amp; Large-Scale Training</title>
   <meta name="description" content="Concept 02 (Compute & Large Training): Technical portal for GPU fabrics, multi-node AI training, HPC simulation clusters, and SUPR compute grants." />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
@@ -40,7 +41,19 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="#top">
-        <div class="brand__logo" aria-hidden="true">N</div>
+        <div class="brand__logo" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 32 32" fill="none">
+            <path d="M8 24V8l16 16V8" stroke="url(#naissCyan)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="8" cy="8" r="2.5" fill="#00d4ff"/>
+            <circle cx="24" cy="24" r="2.5" fill="#a78bfa"/>
+            <defs>
+              <linearGradient id="naissCyan" x1="8" y1="8" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#00d4ff"/>
+                <stop offset="1" stop-color="#a78bfa"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
         <div class="brand__text">
           <strong>NAISS</strong>
           <span>COMPUTE · AI · EUROHPC</span>
@@ -52,7 +65,10 @@
         <a href="#allocations">Compute Grants</a>
         <a href="#engineering">Expert Support</a>
       </nav>
-      <a class="btn btn--cyan" href="https://supr.naiss.se" target="_blank" rel="noopener">Launch SUPR &nearr;</a>
+      <a class="btn btn--cyan" href="https://supr.naiss.se" target="_blank" rel="noopener">
+        Launch SUPR
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
     </div>
   </header>
 
@@ -69,25 +85,43 @@
           Train multi-billion parameter models and run tightly coupled simulations on Sweden’s liquid-cooled GPU and CPU supercomputers—featuring NVIDIA Blackwell &amp; Grace Hopper, AMD MI250X, high-bandwidth fabrics, and free peer-reviewed compute grants.
         </p>
         <div class="hero__actions">
-          <a class="btn btn--cyan" href="#fabrics">Inspect Hardware Matrix &rarr;</a>
-          <a class="btn btn--ghost" href="#playbook">View Slurm &amp; FSDP Playbook</a>
+          <a class="btn btn--cyan" href="#fabrics">
+            Inspect Hardware Matrix
+            <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#playbook">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            View Slurm &amp; FSDP Playbook
+          </a>
         </div>
 
         <div class="telemetry-bar">
           <div class="telemetry-item">
-            <small>Accelerators</small>
+            <small>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M9 2v2M15 20v2M9 20v2M2 15h2M2 9h2M20 15h2M20 9h2"/></svg>
+              Accelerators
+            </small>
             <strong>GB200 · GH200 · MI250X</strong>
           </div>
           <div class="telemetry-item">
-            <small>Interconnect</small>
+            <small>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              Interconnect
+            </small>
             <strong>Slingshot / InfiniBand</strong>
           </div>
           <div class="telemetry-item">
-            <small>AI Factory</small>
+            <small>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+              AI Factory
+            </small>
             <strong>NAISS × RISE</strong>
           </div>
           <div class="telemetry-item">
-            <small>Academic Cost</small>
+            <small>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              Academic Cost
+            </small>
             <strong>0 SEK (SUPR)</strong>
           </div>
         </div>
@@ -105,10 +139,22 @@
           <p>Match your workload—from distributed LLM pretraining to MPI molecular dynamics or GDPR-isolated clinical ML—to the optimal NAISS cluster.</p>
         </div>
         <div class="filter-bar" role="tablist" aria-label="Filter clusters by workload">
-          <button class="filter-btn is-active" data-filter="all">All Systems</button>
-          <button class="filter-btn" data-filter="ai">Large AI / LLMs</button>
-          <button class="filter-btn" data-filter="hpc">HPC Simulation</button>
-          <button class="filter-btn" data-filter="sens">Sensitive Data</button>
+          <button class="filter-btn is-active" data-filter="all">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+            All Systems
+          </button>
+          <button class="filter-btn" data-filter="ai">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg>
+            Large AI / LLMs
+          </button>
+          <button class="filter-btn" data-filter="hpc">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            HPC Simulation
+          </button>
+          <button class="filter-btn" data-filter="sens">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Sensitive Data
+          </button>
         </div>
       </div>
 
@@ -118,7 +164,10 @@
             <span class="cluster-badge cluster-badge--ai">EuroHPC · Flagship</span>
             <span class="cluster-host">NSC · Linköping</span>
           </div>
-          <h3>Arrhenius</h3>
+          <div class="cluster-card__title">
+            <div class="cluster-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M9 2v2M15 20v2M9 20v2M2 15h2M2 9h2M20 15h2M20 9h2"/></svg></div>
+            <h3>Arrhenius</h3>
+          </div>
           <p>Sweden’s first EuroHPC JU supercomputer, unifying high-density AMD Turin CPU nodes with a massive NVIDIA Grace Hopper GPU partition.</p>
           <div class="spec-list">
             <div class="spec-row"><span>Accelerators</span><span>NVIDIA GH200 Superchips</span></div>
@@ -132,7 +181,10 @@
             <span class="cluster-badge cluster-badge--ai">AI Factory · Blackwell</span>
             <span class="cluster-host">NAISS + RISE</span>
           </div>
-          <h3>Sweden AI Factory</h3>
+          <div class="cluster-card__title">
+            <div class="cluster-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></div>
+            <h3>Sweden AI Factory</h3>
+          </div>
           <p>AI-optimized BullSequana supercomputer built for foundation model training, sovereign Nordic AI, startups, SMEs, and academic labs.</p>
           <div class="spec-list">
             <div class="spec-row"><span>Accelerators</span><span>NVIDIA Blackwell GB200</span></div>
@@ -146,7 +198,10 @@
             <span class="cluster-badge cluster-badge--ai">AI / ML Flagship</span>
             <span class="cluster-host">NSC · Linköping</span>
           </div>
-          <h3>Berzelius</h3>
+          <div class="cluster-card__title">
+            <div class="cluster-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <h3>Berzelius</h3>
+          </div>
           <p>Dedicated deep-learning supercomputer funded by the Knut and Alice Wallenberg Foundation for large-scale AI and WASP research.</p>
           <div class="spec-list">
             <div class="spec-row"><span>Accelerators</span><span>NVIDIA A100 / H100 GPUs</span></div>
@@ -160,7 +215,10 @@
             <span class="cluster-badge">Pre-Exascale · EuroHPC</span>
             <span class="cluster-host">Kajaani · Swedish Share</span>
           </div>
-          <h3>LUMI-G &amp; LUMI-C</h3>
+          <div class="cluster-card__title">
+            <div class="cluster-icon cluster-icon--violet" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div>
+            <h3>LUMI-G &amp; LUMI-C</h3>
+          </div>
           <p>One of Europe’s fastest pre-exascale machines. NAISS manages Sweden’s dedicated national share for extreme-scale multi-node runs.</p>
           <div class="spec-list">
             <div class="spec-row"><span>Accelerators</span><span>AMD Instinct MI250X</span></div>
@@ -174,7 +232,10 @@
             <span class="cluster-badge">General HPC · Cray EX</span>
             <span class="cluster-host">PDC · KTH Stockholm</span>
           </div>
-          <h3>Dardel</h3>
+          <div class="cluster-card__title">
+            <div class="cluster-icon cluster-icon--violet" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg></div>
+            <h3>Dardel</h3>
+          </div>
           <p>High-throughput HPE Cray EX supercomputer built for tightly coupled MPI codes, fluid dynamics, quantum chemistry, and materials science.</p>
           <div class="spec-list">
             <div class="spec-row"><span>Architecture</span><span>HPE Cray EX (CPU + GPU)</span></div>
@@ -188,7 +249,10 @@
             <span class="cluster-badge cluster-badge--sens">AI + Sensitive Data</span>
             <span class="cluster-host">C3SE &amp; UPPMAX</span>
           </div>
-          <h3>Alvis &amp; Bianca (SENS)</h3>
+          <div class="cluster-card__title">
+            <div class="cluster-icon cluster-icon--emerald" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><rect x="9" y="10" width="6" height="5" rx="1"/><path d="M10 10V8a2 2 0 0 1 4 0v2"/></svg></div>
+            <h3>Alvis &amp; Bianca (SENS)</h3>
+          </div>
           <p>Alvis delivers interactive ML/AI workflows at Chalmers; Bianca provides an isolated, GDPR-compliant enclave for sensitive clinical &amp; genomic data.</p>
           <div class="spec-list">
             <div class="spec-row"><span>Alvis</span><span>Dedicated AI GPUs + OnDemand</span></div>
@@ -213,12 +277,27 @@
 
       <div class="playbook-shell">
         <div class="playbook-tabs">
-          <div class="playbook-tab-group" role="tablist">
-            <button class="code-tab is-active" data-code="fsdp">01 · PyTorch FSDP Multi-Node</button>
-            <button class="code-tab" data-code="mpi">02 · HPE Cray MPI Simulation</button>
-            <button class="code-tab" data-code="io">03 · Dataset Staging &amp; Containers</button>
+          <div class="playbook-left">
+            <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="playbook-tab-group" role="tablist">
+              <button class="code-tab is-active" data-code="fsdp">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+                01 · PyTorch FSDP Multi-Node
+              </button>
+              <button class="code-tab" data-code="mpi">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                02 · HPE Cray MPI Simulation
+              </button>
+              <button class="code-tab" data-code="io">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/></svg>
+                03 · Dataset Staging &amp; Containers
+              </button>
+            </div>
           </div>
-          <button class="copy-btn" id="copy-code">Copy Snippet</button>
+          <button class="copy-btn" id="copy-code">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span>Copy Snippet</span>
+          </button>
         </div>
         <div class="playbook-body">
           <pre class="playbook-code"><code id="code-display"></code></pre>
@@ -237,33 +316,48 @@
           <h2>Scaling Your Compute Allocation</h2>
           <p>Start with a rolling Small grant to benchmark scaling efficiency, then step up to Medium, NAISS Large, or Sweden AI Factory capacity.</p>
         </div>
-        <a class="btn btn--cyan" href="https://supr.naiss.se" target="_blank" rel="noopener">Apply in SUPR &nearr;</a>
+        <a class="btn btn--cyan" href="https://supr.naiss.se" target="_blank" rel="noopener">
+          Apply in SUPR
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
       </div>
 
       <div class="pipeline-grid">
         <article class="pipeline-card">
-          <div class="pipeline-card__tier">Stage 01 · Benchmark</div>
+          <div class="pipeline-card__head">
+            <div class="pipeline-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <div class="pipeline-card__tier">Stage 01 · Benchmark</div>
+          </div>
           <h3>Small Round</h3>
           <p>Ideal for porting models, verifying multi-node GPU scaling, and preparing strong benchmark data for a Large call.</p>
-          <div class="pipeline-card__meta">Rolling · Approved in days</div>
+          <div class="pipeline-card__meta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Rolling · Approved in days</div>
         </article>
         <article class="pipeline-card">
-          <div class="pipeline-card__tier">Stage 02 · Production</div>
+          <div class="pipeline-card__head">
+            <div class="pipeline-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+            <div class="pipeline-card__tier">Stage 02 · Production</div>
+          </div>
           <h3>Medium Round</h3>
           <p>Sustained GPU/CPU hours plus active project storage for active research teams running continuous training or simulations.</p>
-          <div class="pipeline-card__meta">Continuous · Monthly evaluation</div>
+          <div class="pipeline-card__meta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>Continuous · Monthly review</div>
         </article>
         <article class="pipeline-card">
-          <div class="pipeline-card__tier">Stage 03 · Flagship</div>
+          <div class="pipeline-card__head">
+            <div class="pipeline-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></div>
+            <div class="pipeline-card__tier">Stage 03 · Flagship</div>
+          </div>
           <h3>NAISS Large / LUMI</h3>
           <p>Major compute grants on Arrhenius, Berzelius, Dardel, Alvis, and LUMI awarded by the National Allocation Committee (NAC).</p>
-          <div class="pipeline-card__meta">Biannual · Spring &amp; Autumn calls</div>
+          <div class="pipeline-card__meta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Biannual · Spring &amp; Autumn</div>
         </article>
         <article class="pipeline-card">
-          <div class="pipeline-card__tier">Stage 04 · Sovereign AI</div>
+          <div class="pipeline-card__head">
+            <div class="pipeline-card__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></div>
+            <div class="pipeline-card__tier">Stage 04 · Sovereign AI</div>
+          </div>
           <h3>Sweden AI Factory</h3>
           <p>Fast-track AI compute, sensitive-data security, and MLOps guidance for academic labs, startups, SMEs, and the public sector.</p>
-          <div class="pipeline-card__meta">NAISS × RISE · EuroHPC AI Factory</div>
+          <div class="pipeline-card__meta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg>NAISS × RISE · EuroHPC</div>
         </article>
       </div>
     </div>
@@ -282,14 +376,23 @@
 
       <div class="support-grid">
         <article class="support-card">
+          <div class="support-card__icon support-card__icon--cyan" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
           <h3>Application Experts (AEs)</h3>
           <p>Direct collaboration with HPC &amp; AI specialists for NCCL/RCCL tuning, mixed-precision profiling, CUDA/HIP porting, and memory optimization across multi-node runs.</p>
         </article>
         <article class="support-card">
+          <div class="support-card__icon support-card__icon--violet" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
           <h3>GPU &amp; Distributed AI Bootcamps</h3>
           <p>Hands-on NAISS workshops covering PyTorch FSDP, DeepSpeed, Apptainer containers, Slurm arrays, and profiling tools (Nsight / Omniperf)—free for Swedish researchers.</p>
         </article>
         <article class="support-card">
+          <div class="support-card__icon support-card__icon--emerald" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg>
+          </div>
           <h3>Unified Technical Docs &amp; Helpdesk</h3>
           <p>System-specific module guides, benchmark scripts, live queue/status updates, and fast engineer-to-engineer support tickets routed straight to center specialists.</p>
         </article>
@@ -323,6 +426,38 @@
         });
       });
     });
+
+    function highlightBash(raw) {
+      return raw.split('\n').map(line => {
+        const escaped = line.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        const trimmed = escaped.trim();
+        if (trimmed.startsWith('#SBATCH')) {
+          return escaped.replace(
+            /(#SBATCH)|((?:^|\s)--?[a-zA-Z0-9-]+)(=[^\s]+)?/g,
+            (match, sbatch, flag, val) => {
+              if (sbatch) return `<span class="tok-sbatch">${sbatch}</span>`;
+              const flagHtml = `<span class="tok-flag">${flag}</span>`;
+              const valHtml = val ? `<span class="tok-val">${val}</span>` : '';
+              return flagHtml + valHtml;
+            }
+          );
+        }
+        if (trimmed.startsWith('#')) {
+          return `<span class="tok-comment">${escaped}</span>`;
+        }
+        return escaped.replace(
+          /^(\s*)(module|export|srun|apptainer|torchrun|mksquashfs|rclone|python)(\b)|(\s)(--?[a-zA-Z0-9-]+)(=[^\s]+)?/g,
+          (match, indent, cmd, boundary, sp, flag, val) => {
+            if (cmd) return `${indent}<span class="tok-cmd">${cmd}</span>${boundary}`;
+            const flagHtml = `${sp}<span class="tok-flag">${flag}</span>`;
+            const valHtml = val ? `<span class="tok-val">${val}</span>` : '';
+            return flagHtml + valHtml;
+          }
+        );
+      }).join('\n');
+    }
+
+    const checkSvg = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
 
     // Playbook Code Switcher
     const snippets = {
@@ -400,11 +535,11 @@ rclone copy /proj/naiss2026-ai/checkpoints swestore:project-archive/`,
     function renderCode(key) {
       currentCode = key;
       const s = snippets[key];
-      document.getElementById('code-display').textContent = s.code;
+      document.getElementById('code-display').innerHTML = highlightBash(s.code);
       document.getElementById('code-notes').innerHTML = `
         <h3>${s.title}</h3>
         <p>${s.desc}</p>
-        <ul>${s.bullets.map(b => `<li>${b}</li>`).join('')}</ul>
+        <ul>${s.bullets.map(b => `<li>${checkSvg}<span>${b}</span></li>`).join('')}</ul>
       `;
     }
 
@@ -416,10 +551,12 @@ rclone copy /proj/naiss2026-ai/checkpoints swestore:project-archive/`,
       });
     });
 
-    document.getElementById('copy-code').addEventListener('click', (e) => {
+    document.getElementById('copy-code').addEventListener('click', () => {
       navigator.clipboard.writeText(snippets[currentCode].code);
-      e.target.textContent = 'Copied!';
-      setTimeout(() => { e.target.textContent = 'Copy Snippet'; }, 1600);
+      const btn = document.getElementById('copy-code');
+      const label = btn.querySelector('span');
+      label.textContent = 'Copied!';
+      setTimeout(() => { label.textContent = 'Copy Snippet'; }, 1600);
     });
 
     renderCode('fsdp');

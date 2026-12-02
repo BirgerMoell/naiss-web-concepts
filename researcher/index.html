@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NAISS Researcher Hub — From Scientific Question to Discovery</title>
   <meta name="description" content="Concept 03 (Researcher Journey): Human-centric guide to NAISS compute, sensitive data, SUPR grants, training workshops, and scientific impact." />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@600;700&display=swap" rel="stylesheet" />
@@ -40,7 +41,14 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="#top">
-        <div class="brand__dot" aria-hidden="true">N</div>
+        <div class="brand__dot" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 32 32" fill="none">
+            <path d="M8 24V8l16 16V8" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="8" cy="8" r="2.5" fill="#fed7aa"/>
+            <circle cx="24" cy="24" r="2.5" fill="#fed7aa"/>
+            <circle cx="24" cy="8" r="2.5" fill="#e06d3b"/>
+          </svg>
+        </div>
         <div class="brand__text">
           <strong>NAISS</strong>
           <span>Researcher Enablement Hub</span>
@@ -53,7 +61,10 @@
         <a href="#domains">Science Impact</a>
         <a href="#training">Training</a>
       </nav>
-      <a class="btn btn--teal" href="https://supr.naiss.se" target="_blank" rel="noopener">Start in SUPR &nearr;</a>
+      <a class="btn btn--teal" href="https://supr.naiss.se" target="_blank" rel="noopener">
+        Start in SUPR
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
     </div>
   </header>
 
@@ -62,44 +73,69 @@
     <div class="container">
       <div class="hero-grid">
         <div>
-          <div class="hero-pill">Free for Researchers at Swedish Universities &amp; Institutes</div>
+          <div class="hero-pill">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+            Free for Researchers at Swedish Universities &amp; Institutes
+          </div>
           <h1>Bring Your Research Question. We’ll Power the Science.</h1>
           <p>
             Whether you are analyzing sensitive clinical genomes, training a Nordic language model, or running your first simulation as a PhD student—NAISS provides free national supercomputing, secure storage, and real human experts to help you succeed.
           </p>
           <div style="display:flex; gap:12px; flex-wrap:wrap;">
-            <a class="btn btn--terra" href="#finder">Find Your Resource &rarr;</a>
+            <a class="btn btn--terra" href="#finder">
+              Find Your Resource
+              <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
             <a class="btn btn--soft" href="#grants">How to Get a Grant</a>
           </div>
         </div>
         <div class="hero-visual">
           <img src="../assets/images/hero-researcher.jpg" alt="Warm Scandinavian editorial illustration of protein folding, ocean currents, battery crystal lattice, and neural networks" />
+          <div class="hero-visual__badge">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span>Unified SWAMID login · Free compute, storage &amp; expert support</span>
+          </div>
         </div>
       </div>
 
       <!-- Interactive Goal-Based Resource & Grant Finder -->
       <div class="wizard-box" id="finder">
         <div class="wizard-head">
-          <h2>What would you like to accomplish?</h2>
+          <h2>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+            What would you like to accomplish?
+          </h2>
           <span>Select your goal for an instant NAISS system &amp; grant recommendation</span>
         </div>
 
         <div class="goal-buttons" role="tablist" aria-label="Research goals">
           <button class="goal-btn is-active" data-goal="ai" role="tab">
-            <strong>Train AI / ML Models</strong>
-            <span>Deep learning, LLMs, vision &amp; scientific AI</span>
+            <span class="goal-btn__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M9 2v2M15 20v2M9 20v2M2 15h2M2 9h2M20 15h2M20 9h2"/></svg></span>
+            <div>
+              <strong>Train AI / ML Models</strong>
+              <span>Deep learning, LLMs, vision &amp; scientific AI</span>
+            </div>
           </button>
           <button class="goal-btn" data-goal="sens" role="tab">
-            <strong>Sensitive Clinical Data</strong>
-            <span>Genomics, patient registries &amp; GDPR</span>
+            <span class="goal-btn__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><rect x="9" y="10" width="6" height="5" rx="1"/><path d="M10 10V8a2 2 0 0 1 4 0v2"/></svg></span>
+            <div>
+              <strong>Sensitive Clinical Data</strong>
+              <span>Genomics, patient registries &amp; GDPR</span>
+            </div>
           </button>
           <button class="goal-btn" data-goal="sim" role="tab">
-            <strong>Run Large Simulations</strong>
-            <span>Physics, climate, chemistry &amp; engineering</span>
+            <span class="goal-btn__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></span>
+            <div>
+              <strong>Run Large Simulations</strong>
+              <span>Physics, climate, chemistry &amp; engineering</span>
+            </div>
           </button>
           <button class="goal-btn" data-goal="data" role="tab">
-            <strong>Store &amp; Share Data</strong>
-            <span>Active storage, archival &amp; cloud portals</span>
+            <span class="goal-btn__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span>
+            <div>
+              <strong>Store &amp; Share Data</strong>
+              <span>Active storage, archival &amp; cloud portals</span>
+            </div>
           </button>
         </div>
 
@@ -121,22 +157,30 @@
 
       <div class="pillars-grid">
         <article class="pillar-card">
-          <div class="pillar-icon">01</div>
+          <div class="pillar-icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M9 2v2M15 20v2M9 20v2M2 15h2M2 9h2M20 15h2M20 9h2"/></svg>
+          </div>
           <h3>Free National Compute</h3>
           <p>Access Sweden’s top CPU &amp; GPU systems—including Arrhenius, Dardel, Berzelius, Alvis, and LUMI—at zero cost to your research grant.</p>
         </article>
         <article class="pillar-card">
-          <div class="pillar-icon">02</div>
+          <div class="pillar-icon pillar-icon--terra" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
           <h3>Dedicated Experts</h3>
           <p>Work directly with NAISS Application Experts and local campus support desks to optimize code, install software, and scale faster.</p>
         </article>
         <article class="pillar-card">
-          <div class="pillar-icon">03</div>
+          <div class="pillar-icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
           <h3>Hands-On Training</h3>
           <p>Join free national workshops—from beginner Linux &amp; Slurm courses to advanced GPU programming and sensitive data handling.</p>
         </article>
         <article class="pillar-card">
-          <div class="pillar-icon">04</div>
+          <div class="pillar-icon pillar-icon--terra" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
           <h3>Safe Sensitive Data</h3>
           <p>Analyze personal, clinical, and genomic datasets safely inside Bianca (NAISS-SENS), engineered for full GDPR compliance.</p>
         </article>
@@ -155,22 +199,34 @@
 
       <div class="roadmap-grid">
         <article class="road-step">
-          <span class="road-step__badge">Step 1 · 2 mins</span>
+          <div class="road-step__top">
+            <span class="road-step__badge">Step 1 · 2 mins</span>
+            <svg class="icon road-step__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+          </div>
           <h3>Log in with SWAMID</h3>
           <p>Visit <strong>supr.naiss.se</strong> and sign in with your Swedish university account. No separate registration required.</p>
         </article>
         <article class="road-step">
-          <span class="road-step__badge">Step 2 · Pick Tier</span>
+          <div class="road-step__top">
+            <span class="road-step__badge">Step 2 · Pick Tier</span>
+            <svg class="icon road-step__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
           <h3>Choose Your Round</h3>
           <p>Start with a rolling <strong>Small</strong> or <strong>Medium</strong> grant any day of the year, or apply to biannual <strong>Large</strong> NAC calls.</p>
         </article>
         <article class="road-step">
-          <span class="road-step__badge">Step 3 · Review</span>
+          <div class="road-step__top">
+            <span class="road-step__badge">Step 3 · Review</span>
+            <svg class="icon road-step__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
           <h3>Fast Evaluation</h3>
           <p>Small grants are typically approved within days. Large grants undergo fair peer review by the National Allocation Committee.</p>
         </article>
         <article class="road-step">
-          <span class="road-step__badge">Step 4 · Collaborate</span>
+          <div class="road-step__top">
+            <span class="road-step__badge">Step 4 · Collaborate</span>
+            <svg class="icon road-step__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+          </div>
           <h3>Invite Your Team</h3>
           <p>PIs add PhD students, postdocs, and collaborators in SUPR, request system logins, and start computing immediately.</p>
         </article>
@@ -178,19 +234,31 @@
 
       <div class="faq-list">
         <details class="faq-item" open>
-          <summary>Can a PhD student or postdoc use NAISS resources?</summary>
+          <summary>
+            <span>Can a PhD student or postdoc use NAISS resources?</span>
+            <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
           <p>Yes! A Principal Investigator (PI, typically a researcher with a PhD at a Swedish university) applies for the project grant in SUPR and can then add PhD students, master’s students, and collaborators as project members.</p>
         </details>
         <details class="faq-item">
-          <summary>Can I request compute and storage in the same application?</summary>
+          <summary>
+            <span>Can I request compute and storage in the same application?</span>
+            <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
           <p>Yes. NAISS supports unified project applications in SUPR so you can request compute hours, active project storage, cloud, and sensitive data capacity together.</p>
         </details>
         <details class="faq-item">
-          <summary>What if I am completely new to supercomputers?</summary>
+          <summary>
+            <span>What if I am completely new to supercomputers?</span>
+            <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
           <p>Start with a rolling NAISS Small allocation and join our free “Intro to HPC &amp; Slurm” workshop. Our frontline helpdesk and local university branches are ready to guide you step by step.</p>
         </details>
         <details class="faq-item">
-          <summary>What do I need before applying for Bianca (Sensitive Data)?</summary>
+          <summary>
+            <span>What do I need before applying for Bianca (Sensitive Data)?</span>
+            <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
           <p>You will need an approved ethical review decision (Etikprövningsmyndigheten) where applicable, and your university’s data processing agreement. UPPMAX &amp; NAISS-SENS staff help verify setup before data transfer.</p>
         </details>
       </div>
@@ -207,10 +275,22 @@
       </div>
 
       <div class="domain-tabs" role="tablist" aria-label="Research domains">
-        <button class="domain-tab is-active" data-domain="life">Life Science &amp; Precision Medicine</button>
-        <button class="domain-tab" data-domain="climate">Climate &amp; Baltic Sea</button>
-        <button class="domain-tab" data-domain="materials">Green Energy &amp; Materials</button>
-        <button class="domain-tab" data-domain="ai">Nordic AI &amp; Humanities</button>
+        <button class="domain-tab is-active" data-domain="life">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          Life Science &amp; Precision Medicine
+        </button>
+        <button class="domain-tab" data-domain="climate">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+          Climate &amp; Baltic Sea
+        </button>
+        <button class="domain-tab" data-domain="materials">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          Green Energy &amp; Materials
+        </button>
+        <button class="domain-tab" data-domain="ai">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+          Nordic AI &amp; Humanities
+        </button>
       </div>
 
       <div class="domain-panel" id="domain-panel" aria-live="polite">
@@ -230,22 +310,40 @@
 
       <div class="courses-grid">
         <article class="course-card">
-          <div class="course-date">Online · Beginner Friendly</div>
+          <div class="course-date">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Online · Beginner Friendly
+          </div>
           <h3>Introduction to NAISS &amp; Slurm</h3>
           <p>Learn how to connect via SSH, load software modules, submit batch jobs, and manage project storage efficiently.</p>
-          <div class="course-meta">2 Half-Days · Free Registration</div>
+          <div class="course-meta">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            2 Half-Days · Free Registration
+          </div>
         </article>
         <article class="course-card">
-          <div class="course-date">Uppsala &amp; Online · Life Science</div>
+          <div class="course-date">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Uppsala &amp; Online · Life Science
+          </div>
           <h3>Working Safely with Sensitive Data on Bianca</h3>
           <p>Hands-on guide to NAISS-SENS security workflows, two-factor authentication, Wharf data transfers, and bioinformatics pipelines.</p>
-          <div class="course-meta">1 Day · UPPMAX &amp; NAISS-SENS</div>
+          <div class="course-meta">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            1 Day · UPPMAX &amp; NAISS-SENS
+          </div>
         </article>
         <article class="course-card">
-          <div class="course-date">Online · AI &amp; GPUs</div>
+          <div class="course-date">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg>
+            Online · AI &amp; GPUs
+          </div>
           <h3>Scaling PyTorch Across Multiple GPUs</h3>
           <p>Practical techniques for mixed precision, Apptainer containers, and multi-node distributed training on Alvis, Berzelius &amp; Arrhenius.</p>
-          <div class="course-meta">2 Days · Application Experts</div>
+          <div class="course-meta">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            2 Days · Application Experts
+          </div>
         </article>
       </div>
     </div>
@@ -268,34 +366,43 @@
   </footer>
 
   <script>
+    const uiIcons = {
+      check: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>',
+      ext: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>',
+      up: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>',
+      server: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>',
+      users: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>',
+      spark: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>'
+    };
+
     const goals = {
       ai: {
         title: 'Recommended Path: National GPU Clusters & AI Factory',
         desc: 'For deep learning, computer vision, and foundation models, start with a rolling Small or Medium grant on Alvis or Berzelius—or scale up to Arrhenius, LUMI-G, and the Sweden AI Factory.',
         tags: ['Alvis (Chalmers)', 'Berzelius (NSC)', 'Arrhenius GH200', 'Sweden AI Factory'],
         grant: 'Start with NAISS Small (rolling) → Medium / Large NAC Call',
-        cta: 'Open SUPR Portal &nearr;'
+        cta: 'Open SUPR Portal'
       },
       sens: {
         title: 'Recommended Path: Bianca (NAISS-SENS Secure Enclave)',
         desc: 'Handling patient, genomic, or personal registry data? Bianca at UPPMAX provides isolated virtual project clusters, two-factor login, and dedicated GDPR-compliant support.',
         tags: ['Bianca (UPPMAX)', 'NAISS-SENS Storage', 'GDPR Compliant', 'Bioinformatics Support'],
         grant: 'Apply for NAISS-SENS Small or Medium Round in SUPR',
-        cta: 'Apply for SENS Grant &nearr;'
+        cta: 'Apply for SENS Grant'
       },
       sim: {
         title: 'Recommended Path: High-Performance CPU & GPU Clusters',
         desc: 'Run tightly coupled physics, chemistry, CFD, or climate simulations on Dardel (KTH), Arrhenius (Linköping), Tetralith, or Sweden’s national share of EuroHPC LUMI.',
         tags: ['Dardel (PDC/KTH)', 'Arrhenius (NSC)', 'LUMI National Share', 'Application Experts'],
         grant: 'Benchmark via Small Round → Submit to Spring/Autumn Large Call',
-        cta: 'Start Compute Proposal &nearr;'
+        cta: 'Start Compute Proposal'
       },
       data: {
         title: 'Recommended Path: Swestore, Project Storage & Cloud',
         desc: 'Keep active datasets close to your compute jobs, archive long-term research outputs in Swestore/dCache, or host collaborative web tools on the Swedish Science Cloud.',
         tags: ['Active Project Storage', 'Swestore / dCache', 'Swedish Science Cloud', 'Unified SUPR Grant'],
         grant: 'Bundle storage directly inside your SUPR project application',
-        cta: 'Request Storage in SUPR &nearr;'
+        cta: 'Request Storage in SUPR'
       }
     };
 
@@ -336,12 +443,12 @@
         <div>
           <h3>${g.title}</h3>
           <p>${g.desc}</p>
-          <div class="wizard-tags">${g.tags.map(t => `<span class="wizard-tag">${t}</span>`).join('')}</div>
+          <div class="wizard-tags">${g.tags.map(t => `<span class="wizard-tag">${uiIcons.check}${t}</span>`).join('')}</div>
         </div>
         <div class="wizard-cta-box">
           <small>Suggested Grant Route</small>
           <strong>${g.grant}</strong>
-          <a class="btn btn--teal" style="width:100%" href="https://supr.naiss.se" target="_blank" rel="noopener">${g.cta}</a>
+          <a class="btn btn--teal" style="width:100%" href="https://supr.naiss.se" target="_blank" rel="noopener">${g.cta} ${uiIcons.ext}</a>
         </div>
       `;
     }
@@ -352,12 +459,12 @@
         <div>
           <h3>${d.title}</h3>
           <p>${d.desc}</p>
-          <a class="btn btn--soft" href="#finder">Match Your Project to These Systems &uarr;</a>
+          <a class="btn btn--soft" href="#finder">Match Your Project to These Systems ${uiIcons.up}</a>
         </div>
         <div class="domain-fact-box">
-          <div><strong>Primary NAISS Systems</strong>${d.systems}</div>
-          <div><strong>Expert Enablement</strong>${d.support}</div>
-          <div><strong>National Impact</strong>${d.impact}</div>
+          <div class="domain-fact-box__row"><strong>${uiIcons.server}Primary NAISS Systems</strong>${d.systems}</div>
+          <div class="domain-fact-box__row"><strong>${uiIcons.users}Expert Enablement</strong>${d.support}</div>
+          <div class="domain-fact-box__row"><strong>${uiIcons.spark}National Impact</strong>${d.impact}</div>
         </div>
       `;
     }
